@@ -1,0 +1,21 @@
+# build outputs
+*.o
+*.out
+*.elf
+*.bin
+*.exe
+
+# build dirs
+build/
+dist/
+
+# logs
+*.log
+
+# editor configs
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
